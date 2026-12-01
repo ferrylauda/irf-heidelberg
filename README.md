@@ -63,8 +63,13 @@ committed). Visitors on `/` whose saved or browser language is Indonesian or Ger
 
 Everything is edited in `js/news.js` (texts once per language):
 
-- **News:** add an entry to `items` (newest first, date as `YYYY-MM-DD`). While `items` is empty
-  and no breaking news is active, the News section and its menu link are hidden.
+- **News:** add an entry to `items` (newest first). While `items` is empty and no breaking news
+  is active, the News section and its menu link are hidden.
+  - Simple entry: `title` and `text`, optional `date` (`YYYY-MM-DD`).
+  - Featured entry (see the examples and the comment in the file): `label`, `title`, `subtitle`,
+    `facts`, `rows`, `link` and an `image`: a brochure (thumbnail, opens as a pop-up) or a banner
+    with `slides` (changes by itself, numbered buttons). Put images in `images/`.
+  - `until: "YYYY-MM-DD"` on any entry hides it automatically the day after (Heidelberg time).
 - **Breaking news pop-up** (e.g. a short-notice change of service time): fill in `breaking`,
   set `active: true` and give it a new `id`. Visitors see it as a pop-up once; after closing
   it, it stays pinned at the top of the News section. Set `active: false` to remove it.

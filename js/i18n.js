@@ -31,6 +31,9 @@ window.I18N = {
     "news.title": "Announcements",
     "notice.label": "Important notice",
     "notice.close": "OK, got it",
+    "news.brochure": "View brochure",
+    "news.brochureClose": "Close",
+    "news.slide": "Image",
 
     "about.eyebrow": "About us",
     "about.title": "A home for believers from every nation",
@@ -178,6 +181,9 @@ window.I18N = {
     "news.title": "Pengumuman",
     "notice.label": "Pemberitahuan penting",
     "notice.close": "Baik, mengerti",
+    "news.brochure": "Lihat brosur",
+    "news.brochureClose": "Tutup",
+    "news.slide": "Gambar",
 
     "about.eyebrow": "Tentang Kami",
     "about.title": "Rumah bagi orang percaya dari segala bangsa",
@@ -325,6 +331,9 @@ window.I18N = {
     "news.title": "Ankündigungen",
     "notice.label": "Wichtiger Hinweis",
     "notice.close": "Verstanden",
+    "news.brochure": "Flyer ansehen",
+    "news.brochureClose": "Schließen",
+    "news.slide": "Bild",
 
     "about.eyebrow": "Über uns",
     "about.title": "Ein Zuhause für Gläubige aus allen Nationen",

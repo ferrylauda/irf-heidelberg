@@ -580,12 +580,3 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.2; marg
   .confession-block { padding: 28px 22px; }
   .hero::after { opacity: .5; }
 }
-
-/* Program page: the brochure pages as images under the site header */
-.program-page { background: #e9e6df; }
-.program-page .site-header { background: rgba(250, 247, 241, .97); color: var(--navy-deep); box-shadow: 0 1px 0 var(--line); }
-.program-page .brand-mark { color: var(--gold); }
-.program { padding: var(--header-h) 12px 32px; }
-.program-pages { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.program-pages img { display: block; width: 100%; max-width: 900px; height: auto; background: #fff; box-shadow: 0 2px 12px rgba(0, 0, 0, .18); }
-.program-bar { position: sticky; top: var(--header-h); z-index: 5; margin: 0 -12px 12px; padding: 10px 12px; text-align: center; background: rgba(250, 247, 241, .97); box-shadow: 0 1px 0 var(--line); }

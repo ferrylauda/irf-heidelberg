@@ -29,7 +29,7 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8").replace(/\
 // Version stamps for css/ and js/ files
 const ASSET_REF = /((?:href|src)="\/?)((?:css|js)\/[\w.-]+\.(?:css|js))(\?v=[0-9a-f]+)?(")/g;
 const versionOf = (file) => crypto.createHash("md5").update(read(file)).digest("hex").slice(0, 10);
-for (const page of ["index.html", "legal.html", "404.html", "program.html"]) {
+for (const page of ["index.html", "legal.html", "404.html"]) {
   const before = read(page);
   const after = before.replace(ASSET_REF, (m, open, file, old, close) => `${open}${file}?v=${versionOf(file)}${close}`);
   if (after !== before) {

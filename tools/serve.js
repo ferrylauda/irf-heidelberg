@@ -17,8 +17,7 @@ const types = {
   ".xml": "text/xml; charset=utf-8",
   ".txt": "text/plain; charset=utf-8",
   ".jpg": "image/jpeg",
-  ".png": "image/png",
-  ".pdf": "application/pdf"
+  ".png": "image/png"
 };
 
 http.createServer((req, res) => {

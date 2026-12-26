@@ -49,42 +49,6 @@ window.NEWS = {
      News section and its menu link are hidden. Separate several blocks with commas. */
   items: [
     {
-      until: "2026-12-25",
-      label: { en: "Christmas Service", id: "Ibadah Natal", de: "Weihnachtsgottesdienst" },
-      title: { en: "The Christmas Spirit", id: "The Christmas Spirit", de: "The Christmas Spirit" },
-      subtitle: { en: "Isaiah 11:1–11", id: "Yesaya 11:1–11", de: "Jesaja 11,1–11" },
-      facts: [
-        {
-          icon: "calendar",
-          title: { en: "Friday, 25 December 2026", id: "Jumat, 25 Desember 2026", de: "Freitag, 25. Dezember 2026" },
-          note: { en: "11:00–12:30", id: "11:00–12:30", de: "11:00–12:30 Uhr" }
-        },
-        {
-          icon: "place",
-          title: { en: "Peterskirche (Universitätskirche)", id: "Peterskirche (Universitätskirche)", de: "Peterskirche (Universitätskirche)" },
-          note: { en: "Plöck 70, 69117 Heidelberg", id: "Plöck 70, 69117 Heidelberg", de: "Plöck 70, 69117 Heidelberg" }
-        },
-        {
-          icon: "person",
-          title: { en: "Rev. Prof. Billy Kristanto", id: "Rev. Prof. Billy Kristanto", de: "Rev. Prof. Billy Kristanto" },
-          note: { en: "Dr. phil., Dr. theol.", id: "Dr. phil., Dr. theol.", de: "Dr. phil., Dr. theol." }
-        },
-        {
-          icon: "language",
-          title: { en: "English", id: "Bahasa Inggris", de: "Englisch" },
-          note: { en: "with German translation", id: "dengan terjemahan bahasa Jerman", de: "mit deutscher Übersetzung" }
-        }
-      ],
-      image: {
-        src: "/images/christmas-2026.jpg",
-        alt: {
-          en: "Brochure: The Christmas Spirit, Christmas service on 25 December 2026, 11:00, Peterskirche Heidelberg",
-          id: "Brosur: The Christmas Spirit, ibadah Natal 25 Desember 2026 pukul 11:00, Peterskirche Heidelberg",
-          de: "Flyer: The Christmas Spirit, Weihnachtsgottesdienst am 25. Dezember 2026 um 11:00 Uhr, Peterskirche Heidelberg"
-        }
-      }
-    },
-    {
       until: "2027-08-09",
       label: { en: "EREC 2027", id: "EREC 2027", de: "EREC 2027" },
       image: {
